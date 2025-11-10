@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    color: #1c1c1c;
+    background: url('../assets/img/backgroud.jpeg') center center / cover no-repeat fixed;
+    line-height: 1.5;
+}
+
+/* removido: vídeo de fundo */
+
+header {
+    background-color: transparent;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    margin: 20px 0 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin-right: 20px;
+    padding: 0 10px;
+}
+
+.logo-header {
+    height: 100px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    margin-right: 20px;
+    gap: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+ul li a {
+    color: #fcfcfc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+ul li a:hover,
+ul li a:focus {
+    color: #5f4ccc;
+    outline: none;
+    transform: translateY(-1px);
+}
+
+.button-header {
+    background-color: #5f4ccc;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.button-header:hover {
+    background-color: #6047ec;
+    color: #fff;
+    scale: 1.05;
+}
+
+.button-header:active {
+    background-color: #3b1bec;
+    color: #fff;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 100px;
+    gap: 40px;
+}
+
+.container-main {
+    width: 50%;
+    justify-content: space-between;
+}
+
+.logo-main {
+    height: 200px;
+}
+
+p {
+    color: #ffffff;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.container-main p {
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 560px;
+}
+
+.button-main {
+    background-color: #5f4ccc;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    margin-top: 20px;
+}
+
+.button-main:hover {
+    background-color: #6047ec;
+    color: #fff;
+    scale: 1.05;
+}
+
+.button-main:active {
+    background-color: #3b1bec;
+    color: #fff;
+}
+
+.img-mario {
+    height: 500px;
+    max-width: 100%;
+    width: auto;
+}
+
+footer {
+    margin-top: 80px;
+    padding: 16px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+footer p {
+    color: #ffffff;
+    opacity: 0.9;
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+/* WhatsApp flutuante */
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    z-index: 999;
+}
+
+.whatsapp-float img {
+    width: 36px;
+    height: 36px;
+    display: block;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+    .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .whatsapp-float img {
+        width: 34px;
+        height: 34px;
+    }
+}
+/* Layout refinements */
+.container-main {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.logo-main {
+    height: 200px;
+    max-width: 100%;
+    width: auto;
+}
+
+/* Acessibilidade: foco visível nos botões */
+.button-header:focus,
+.button-main:focus {
+    outline: 3px solid #a89bff;
+    outline-offset: 2px;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .container-main {
+        width: 100%;
+        max-width: 720px;
+        padding: 0 20px;
+        align-items: flex-start;
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .img-mario {
+        height: 380px;
+    }
+}
+
+@media (max-width: 640px) {
+    header {
+        margin: 10px 0 10px 0;
+        padding: 10px;
+    }
+
+    nav {
+        justify-content: space-between;
+        gap: 10px;
+        padding-right: 100px;
+    }
+
+    .nav-menu {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+        padding: 0;
+        text-align: right;
+    }
+
+    ul {
+        gap: 12px;
+        margin-right: 0;
+        flex-direction: row;
+        width: auto;
+        align-items: center;
+        text-align: right;
+    }
+
+    .logo-header {
+        height: 70px;
+    }
+
+    .logo-main {
+        height: 160px;
+    }
+
+    .img-mario {
+        height: 300px;
+    }
+
+    .button-header,
+    .button-main {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
